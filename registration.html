@@ -1,36 +1,239 @@
+
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Event Registration | New Year Eve Run Yangon 2026</title><link rel="stylesheet" href="styles.css"></head>
-<body><div class="site-shell"><header class="topbar"><a class="brand" href="index.html"><img class="brand-logo" src="assets/swalsone-logo.png" alt="Swal-Sone Service logo"><span>SWAL-SONE <small>SERVICE</small></span></a><nav><a href="index.html">Home</a><a class="active" href="registration.html">Event Registration</a><a href="official-registration.html">Official Registration List</a><a href="official-results.html">Official Result List</a></nav><a class="btn btn-small" href="#registration-form">Register Now ↗</a></header>
-<main class="page-main"><div class="page-title"><p class="eyebrow">YOUR RACE JOURNEY STARTS HERE</p><h1>Event <span>Registration</span></h1><p>Complete the form and upload your payment screenshot. Your ticket will be available after manual payment approval.</p></div>
-<div class="form-layout"><form id="registration-form" class="panel form-panel">
-<h2>Participant Details</h2><div class="form-grid">
-<label class="field full">Event Name<input id="eventName" readonly value="New Year Eve Run Yangon 2026"></label>
-<label class="field">Event Date<input id="eventDate" readonly value="30 December 2026"></label>
-<label class="field">Distance / Ticket Category<select id="category" name="category" required><option value="">Select distance</option><option value="4.5 KM">4.5 KM</option><option value="9 KM">9 KM</option></select></label>
-<label class="field full price-field">Registration Fee <strong id="fee">Choose a distance to see fee</strong></label>
-<label class="field">Full Name<input name="fullName" required autocomplete="name" maxlength="120"></label>
-<label class="field">Gender<select name="gender" required><option value="">Select gender</option><option>Male</option><option>Female</option><option>Other</option></select></label>
-<label class="field">Nationality<input name="nationality" required value="Myanmar"></label>
-<label class="field">Student?<select id="student" name="student" required><option value="">Select</option><option value="Yes">Yes</option><option value="No">No</option></select></label>
-<label class="field" id="idField">National ID / Passport<input name="nationalId" id="nationalId" maxlength="80"></label>
-<label class="field">Date of Birth<input name="dob" type="date" required></label>
-<label class="field">Father Name<input name="fatherName" required maxlength="120"></label>
-<label class="field">Email<input name="email" type="email" required autocomplete="email"></label>
-<label class="field">Mobile No<input name="mobile" type="tel" required autocomplete="tel"></label>
-<label class="field">Viber No<input name="viber" type="tel"></label>
-<label class="field">City<input name="city" required></label>
-<label class="field">Blood Type<select name="bloodType"><option value="">Select (optional)</option><option>A+</option><option>A-</option><option>B+</option><option>B-</option><option>AB+</option><option>AB-</option><option>O+</option><option>O-</option><option>Unknown</option></select></label>
-<label class="field">Emergency Contact No<input name="emergencyContact" type="tel" required></label>
-<label class="field">T-shirt Size<select id="shirtSize" name="shirtSize" required><option value="">Select size</option><option value="XS">XS</option><option value="S">S</option><option value="M">M</option><option value="L">L</option><option value="XL">XL</option><option value="2XL">2XL</option><option value="3XL">3XL</option></select><small id="shirtStockStatus" class="muted" aria-live="polite">Checking available sizes…</small></label>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10143c">
+<title>Registration Closed | New Year Eve Run Yangon 2026</title>
+<link rel="stylesheet" href="styles.css">
+
+<style>
+.registration-full-notice {
+  max-width: 1000px;
+  margin: 35px auto 45px;
+  padding: 55px 25px;
+  text-align: center;
+  border-radius: 25px;
+  background: linear-gradient(135deg,#10143c,#25205c,#721b55);
+  border: 3px solid #ffca45;
+  color: white;
+  box-shadow: 0 15px 40px rgba(0,0,0,.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.registration-full-notice::before {
+  content: "✦  ✧  ✺  ✦  ✧";
+  display: block;
+  color: #ffcf43;
+  font-size: 28px;
+  letter-spacing: 15px;
+  margin-bottom: 20px;
+}
+
+.full-notice-icon {
+  font-size: 75px;
+  margin-bottom: 12px;
+}
+
+.registration-full-notice h1 {
+  color: #ffcf43;
+  font-size: clamp(38px,7vw,72px);
+  font-weight: 900;
+  line-height: 1.15;
+  margin: 10px 0;
+}
+
+.registration-full-notice h2 {
+  color: #ffffff;
+  font-size: clamp(27px,5vw,46px);
+  font-weight: 900;
+  margin: 15px 0;
+}
+
+.notice-line {
+  width: 130px;
+  height: 5px;
+  background: #ffcf43;
+  margin: 28px auto;
+  border-radius: 10px;
+}
+
+.registration-full-notice h3 {
+  color: #ff8585;
+  font-size: clamp(22px,4vw,36px);
+  font-weight: 900;
+  margin: 15px 0 25px;
+}
+
+.registration-full-notice p {
+  font-size: clamp(16px,2.5vw,21px);
+  line-height: 1.8;
+  margin: 12px auto;
+  max-width: 750px;
+}
+
+.registration-full-notice .notice-thanks {
+  color: #ffcf43;
+  font-size: clamp(19px,3vw,27px);
+  font-weight: 800;
+}
+
+.notice-footer {
+  margin: 32px auto 0;
+  padding: 18px 15px;
+  max-width: 650px;
+  border-radius: 12px;
+  background: #ffcf43;
+  color: #171536;
+  font-size: clamp(17px,3vw,26px);
+  font-weight: 900;
+}
+
+.registration-full-notice .event-name {
+  color: #ffcf43;
+  font-weight: 900;
+}
+
+@media(max-width:600px) {
+  .registration-full-notice {
+    margin: 20px 10px 30px;
+    padding: 38px 17px;
+  }
+
+  .registration-full-notice::before {
+    letter-spacing: 6px;
+    font-size: 22px;
+  }
+
+  .full-notice-icon {
+    font-size: 60px;
+  }
+}
+</style>
+</head>
+
+<body>
+<div class="site-shell">
+
+<header class="topbar">
+<a class="brand" href="index.html">
+<img class="brand-logo" src="assets/swalsone-logo.png" alt="Swal-Sone Service logo">
+<span>SWAL-SONE <small>SERVICE</small></span>
+</a>
+
+<nav>
+<a href="index.html">Home</a>
+<a class="active" href="registration.html">Event Registration</a>
+<a href="official-registration.html">Official Registration List</a>
+<a href="official-results.html">Official Result List</a>
+</nav>
+
+<a class="btn btn-small" href="#ticket">Find My Ticket ↗</a>
+</header>
+
+<main class="page-main">
+
+<div class="page-title">
+<p class="eyebrow">NEW YEAR EVE RUN YANGON 2026</p>
+<h1>Event <span>Registration</span></h1>
 </div>
-<div class="size-chart"><div><p class="eyebrow">SIZE GUIDE</p><h3>Choose your race-fit</h3></p><img src="assets/tshirt-size-chart.svg" alt="Sample T-shirt size chart"></div></div>
-<h2 class="section-gap">Payment</h2><div class="payment-box"><div><p class="eyebrow">KBZPAY</p><h3>Scan to pay</h3><p>Use the official event QR provided by the organiser. Check the amount before paying.</p><div id="kbzQr" class="qr-placeholder">
-<img src="assets/kbzpay-qr.png" alt="Official KBZPay payment QR code" style="display:block;max-width:100%;width:220px;height:auto;margin:0 auto 8px;border-radius:8px" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
-<small hidden>KBZPay QR image not added yet. Add your QR image as assets/kbzpay-qr.png.</small>
-</div><p id="paymentInstructions" class="muted">Payment details will be published here by the organiser.</p></div><div class="form-grid payment-fields"><label class="field full">Payment Reference (Optional)<input name="paymentReference" maxlength="100"></label><label class="field full">Payment Screenshot <span class="required">*</span><input name="paymentScreenshot" id="paymentScreenshot" type="file" accept="image/*" required><small>Required. JPG/PNG/WebP, up to 5 MB.</small></label></div></div>
-<label class="consent"><input type="checkbox" name="consent" required> I confirm that the information is correct and agree to the event registration terms.</label>
-<button class="btn submit-btn" type="submit" id="submitBtn">Submit Registration <span>→</span></button><p class="muted small">Submitting does not mean payment is approved. The organiser will review it manually.</p><div id="registrationMessage" class="notice" role="status" hidden></div>
+
+<!-- REGISTRATION FULL ANNOUNCEMENT -->
+
+<section class="registration-full-notice">
+
+<div class="full-notice-icon">🎉</div>
+
+<h1>REGISTRATION FULL!</h1>
+
+<h2>800 RUNNERS REACHED</h2>
+
+<div class="notice-line"></div>
+
+<h3>REGISTRATION IS NOW CLOSED</h3>
+
+<p class="notice-thanks">
+Thank You for Your Amazing Support!
+</p>
+
+<p>
+We are delighted to announce that all available runner slots for
+</p>
+
+<p class="event-name">
+NEW YEAR EVE RUN YANGON 2026
+</p>
+
+<p>
+have been completely filled.
+</p>
+
+<p>
+Unfortunately, we are unable to accept any additional registrations.
+</p>
+
+<div class="notice-footer">
+SEE YOU AT THE STARTING LINE! 🏃
+</div>
+
+</section>
+
+<!-- EXISTING APPROVED TICKET LOOKUP -->
+
+<section class="panel ticket-lookup" id="ticket">
+
+<p class="eyebrow">ALREADY REGISTERED?</p>
+
+<h2>Find Approval Ticket</h2>
+
+<p class="muted">
+Already registered? Enter your Registration ID and email
+to find your approved runner ticket.
+</p>
+
+<form id="ticketForm" class="lookup-row">
+
+<label class="field">
+Registration ID
+<input name="registrationId" required placeholder="e.g. NYR-2026-0001">
+</label>
+
+<label class="field">
+Registration Email
+<input name="email" type="email" required placeholder="The email used to register">
+</label>
+
+<button class="btn" type="submit">Find Ticket</button>
+
 </form>
-<aside class="panel side-panel"><p class="eyebrow">RACE NIGHT</p><h2>Run into a brighter year.</h2><div class="side-art">🏃‍♀️<span>✦</span><span>✺</span><span>🎆</span></div><ul><li>📍 Kandawgyi Park Loop, Yangon</li><li>📅 30 December 2026</li><li>🎽 T-shirt subject to available sizes</li><li>🎟️ QR ticket after approval</li></ul><div class="notice notice-warning">Please keep your Registration ID and email. You will need both to find your approved ticket.</div></aside></div>
-<section class="panel ticket-lookup" id="ticket"><p class="eyebrow">ALREADY REGISTERED?</p><h2>Find Approval Ticket</h2><form id="ticketForm" class="lookup-row"><label class="field">Registration ID<input name="registrationId" required placeholder="e.g. NYR-2026-0001"></label><label class="field">Registration Email<input name="email" type="email" required placeholder="The email used to register"></label><button class="btn" type="submit">Find Ticket</button></form><div id="ticketResult" class="ticket-result" hidden></div></section></main>
-<footer><a class="brand" href="index.html"><img class="brand-logo" src="assets/swalsone-logo.png" alt="Swal-Sone Service logo"><span>SWAL-SONE <small>SERVICE</small></span></a><p>© 2026 Swal-Sone Service. All rights reserved.</p><p class="footer-note">Run together. Celebrate together. Start the new year brighter.</p></footer></div><script src="config.js"></script><script src="app.js"></script></body></html>
+
+<div id="ticketResult" class="ticket-result" hidden></div>
+
+</section>
+
+</main>
+
+<footer>
+
+<a class="brand" href="index.html">
+<img class="brand-logo" src="assets/swalsone-logo.png" alt="Swal-Sone Service logo">
+<span>SWAL-SONE <small>SERVICE</small></span>
+</a>
+
+<p>© 2026 Swal-Sone Service. All rights reserved.</p>
+
+<p class="footer-note">
+Run together. Celebrate together. Start the new year brighter.
+</p>
+
+</footer>
+
+</div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
