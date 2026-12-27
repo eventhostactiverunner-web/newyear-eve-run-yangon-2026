@@ -13,7 +13,7 @@
 <g opacity=".2" stroke="#e6fbff" stroke-width="5"><path d="M0 610 Q300 590 620 615 T1250 610 T1600 600"/><path d="M0 690 Q320 670 650 692 T1280 685 T1600 680"/><path d="M0 770 Q350 748 700 775 T1320 765 T1600 755"/></g>
 <!-- far shore -->
 <path d="M0 520 Q220 475 420 510 T820 500 T1250 505 T1600 480" fill="none" stroke="#174f39" stroke-width="38"/>
-<g fill="#174b36"><circle cx="150" cy="472" r="70"/><circle cx="255" cy="468" r="85"/><circle cx="390" cy="480" r="62/><circle cx="620" cy="472" r="75"/><circle cx="850" cy="475" r="66"/><circle cx="1040" cy="474" r="84"/></g>
+<g fill="#174b36"><circle cx="150" cy="472" r="70"/><circle cx="255" cy="468" r="85"/><circle cx="390" cy="480" r="62"/><circle cx="620" cy="472" r="75"/><circle cx="850" cy="475" r="66"/><circle cx="1040" cy="474" r="84"/></g>
 <!-- distant golden pavilion / royal barge -->
 <g transform="translate(1160 300)">
  <path d="M0 220 Q190 280 390 210 L350 248 Q170 305 -15 245Z" fill="#7a3d20" stroke="#f4c44d" stroke-width="8"/>
