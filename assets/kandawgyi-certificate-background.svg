@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#1686d7"/><stop offset=".62" stop-color="#c9e9f5"/><stop offset="1" stop-color="#f7d99a"/></linearGradient>
+ <linearGradient id="lake" x2="0" y2="1"><stop stop-color="#6eb9d0"/><stop offset="1" stop-color="#07558a"/></linearGradient>
+ <linearGradient id="path" x2="0" y2="1"><stop stop-color="#d9c39a"/><stop offset="1" stop-color="#76634d"/></linearGradient>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#fff0a0"/><stop offset=".5" stop-color="#d9a52f"/><stop offset="1" stop-color="#80551c"/></linearGradient>
+ <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="1600" height="900" fill="url(#sky)"/>
+<circle cx="245" cy="335" r="110" fill="#fff4c2" opacity=".48" filter="url(#soft)"/>
+<path d="M0 475 Q180 410 360 465 T720 450 T1100 460 T1600 430 V900 H0Z" fill="#326f50"/>
+<path d="M0 535 Q250 510 520 535 Q900 500 1180 535 Q1400 510 1600 520 V900 H0Z" fill="url(#lake)"/>
+<g opacity=".2" stroke="#e6fbff" stroke-width="5"><path d="M0 610 Q300 590 620 615 T1250 610 T1600 600"/><path d="M0 690 Q320 670 650 692 T1280 685 T1600 680"/><path d="M0 770 Q350 748 700 775 T1320 765 T1600 755"/></g>
+<!-- far shore -->
+<path d="M0 520 Q220 475 420 510 T820 500 T1250 505 T1600 480" fill="none" stroke="#174f39" stroke-width="38"/>
+<g fill="#174b36"><circle cx="150" cy="472" r="70"/><circle cx="255" cy="468" r="85"/><circle cx="390" cy="480" r="62/><circle cx="620" cy="472" r="75"/><circle cx="850" cy="475" r="66"/><circle cx="1040" cy="474" r="84"/></g>
+<!-- distant golden pavilion / royal barge -->
+<g transform="translate(1160 300)">
+ <path d="M0 220 Q190 280 390 210 L350 248 Q170 305 -15 245Z" fill="#7a3d20" stroke="#f4c44d" stroke-width="8"/>
+ <path d="M55 210 V100 H320 V210Z" fill="#174e70" stroke="url(#gold)" stroke-width="9"/>
+ <path d="M35 105 L185 5 L345 105Z" fill="#147c85" stroke="url(#gold)" stroke-width="10"/>
+ <path d="M105 60 L185 -65 L265 60Z" fill="#d39a24" stroke="#fff0a1" stroke-width="8"/>
+ <path d="M160 -65 L185 -115 L210 -65Z" fill="#ffdf67"/>
+ <path d="M65 145 H310 M85 185 H290" stroke="#f5d26b" stroke-width="10"/>
+ <g fill="#ffe8a0"><path d="M90 115h28v40H90z"/><path d="M155 115h28v40h-28z"/><path d="M220 115h28v40h-28z"/></g>
+</g>
+<!-- promenade -->
+<path d="M0 900 L0 725 Q150 630 345 620 Q440 615 510 640 L660 900Z" fill="url(#path)"/>
+<path d="M0 735 Q180 640 365 635" fill="none" stroke="#f5e2b8" stroke-width="18"/>
+<path d="M0 770 Q180 670 390 660" fill="none" stroke="#493f31" stroke-width="9"/>
+<g stroke="#263f3c" stroke-width="12"><path d="M50 765v80M145 720v88M250 685v85M355 670v76M455 682v70"/></g>
+<g stroke="#e7d2a2" stroke-width="9"><path d="M50 765 Q190 690 355 670 T455 682"/></g>
+<!-- tree canopy -->
+<g fill="#17472f"><circle cx="20" cy="35" r="150"/><circle cx="180" cy="20" r="130"/><circle cx="365" cy="30" r="145"/><circle cx="550" cy="-25" r="120"/><circle cx="1420" cy="5" r="150"/><circle cx="1570" cy="85" r="150"/></g>
+<g fill="#347747" opacity=".95"><circle cx="80" cy="115" r="110"/><circle cx="260" cy="95" r="95"/><circle cx="430" cy="85" r="100"/><circle cx="1330" cy="75" r="115"/><circle cx="1510" cy="160" r="110"/></g>
+<g stroke="#563b22" stroke-width="24" fill="none"><path d="M0 0 Q90 95 125 260"/><path d="M1600 0 Q1510 90 1470 245"/></g>
+<g fill="#f5d36e" opacity=".65"><circle cx="180" cy="330" r="5"/><circle cx="215" cy="350" r="4"/><circle cx="270" cy="315" r="4"/><circle cx="1410" cy="260" r="5"/></g>
+</svg>
