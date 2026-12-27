@@ -236,6 +236,45 @@ footer{color:#aaa8d0}
 #certificate .ctitle{text-align:center!important;margin-left:auto!important;margin-right:auto!important}
 #certificate .runner{display:none!important}
 </style>
+
+<style id="certificate-compact-mobile-layout">
+/* Remove decorative symbols above the certificate heading */
+#certificate.cert:before,#certificate.cert:after,
+#certificate.cert .hero:before,#certificate.cert .hero:after{
+  content:none!important;display:none!important;
+}
+/* Reduce vertical footprint while preserving all certificate information */
+#certificate.cert{padding:20px 28px 16px!important}
+#certificate .hero{margin:0 auto 3px!important;min-height:0!important}
+#certificate .ctitle{font-size:clamp(19px,2.6vw,25px)!important;line-height:1.12!important}
+#certificate .csubtitle{margin:5px 0 7px!important;padding:5px 14px!important}
+#certificate p{margin:5px 0!important}
+#certificate .cname{margin:5px 0 7px!important;padding-bottom:4px!important}
+#certificate .details{margin-top:9px!important;padding:7px 3px!important;gap:4px!important}
+#certificate .detail{margin:2px 5px!important}
+#certificate .detail span{margin-bottom:2px!important}
+#certificate .cbottom{margin-top:8px!important;gap:10px!important}
+#certificate .stamp{width:72px!important;height:72px!important}
+#certificate .organizer strong{font-size:16px!important}
+@media(max-width:600px){
+  .modal{padding:5px!important}
+  .modal-content{width:100%!important;margin:0 auto!important;padding:7px!important;border-radius:10px!important}
+  #certificate.cert{padding:15px 12px 12px!important;border-width:2px!important;outline-offset:-7px!important}
+  #certificate .ctitle{font-size:clamp(17px,5vw,22px)!important;line-height:1.08!important}
+  #certificate .csubtitle{font-size:10px!important;letter-spacing:1.4px!important;margin:4px 0 5px!important;padding:4px 10px!important}
+  #certificate p{font-size:11px!important;line-height:1.25!important;margin:4px 0!important}
+  #certificate .cname{font-size:clamp(19px,6vw,27px)!important;margin:4px 0 5px!important;padding:0 8px 3px!important}
+  #certificate .details{margin-top:6px!important;padding:5px 1px!important;gap:2px!important}
+  #certificate .detail{min-width:calc(33.333% - 12px)!important;margin:2px 3px!important}
+  #certificate .detail span{font-size:8px!important;letter-spacing:.2px!important}
+  #certificate .detail strong{font-size:12px!important}
+  #certificate .cbottom{margin-top:6px!important;gap:6px!important}
+  #certificate .organizer span{font-size:8px!important}
+  #certificate .organizer strong{font-size:12px!important;line-height:1.15!important}
+  #certificate .stamp{width:52px!important;height:52px!important}
+  .print-actions{margin-top:8px!important}
+}
+</style>
 </head>
 <body><div class="container">
 <header><div class="brand">SWAL-SONE SERVICE PRESENTS</div><h1>🏃 New Year's Eve Run Yangon 2026</h1><p class="subtitle">Official Race Timing &amp; Runner Results</p><div class="owner">Organized &amp; Managed by Triathlon Myanmar & Swal-Sone Service</div></header>
